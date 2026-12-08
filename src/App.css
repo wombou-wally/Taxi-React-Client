@@ -1,0 +1,163 @@
+.page
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.card
+{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 900px;
+  min-height: 520px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+.card-visual
+{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('./assets/taxi-night.jpg');
+  background-position: center;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  z-index: 1;
+  transition: transform 0.6s ease;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+}
+.panel-button
+{
+  margin-top: 20px;
+  padding: 10px 28px;
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.panel-button:hover
+{
+  background: rgba(255, 255, 255, 0.15);
+}
+.card-form
+{
+  padding: 40px;
+}
+.title
+{
+  text-align: left;
+}
+.subtitle
+{
+  color: #6b7280;
+}
+.field
+{
+  margin-bottom: 16px;
+}
+.field label
+{
+  text-align: left;
+  display: block;
+  font-size: 14px;
+  color: rgb(63, 62, 62);
+}
+.field input
+{
+  font-family: inherit;
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid rgb(42, 42, 45);
+  border-radius: 20px;
+}
+.field input:focus
+{
+  outline: none;
+  border-color: #ffc107;
+  
+}
+.submit-button
+{
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  background-color: #ffc107;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.submit-button:hover:not(:disabled)
+{
+  background-color: #e4ac03;
+}
+.submit-button:disabled
+{
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.error-message
+{
+  color: red;
+  font-size: 0.875rem;
+  padding: 8px 12px;
+  margin: 0 0 12px;
+}
+.success
+{
+  color: #027a48;
+}
+.card.swapped .card-visual
+{
+  transform: translateX(100%);
+}
+.create-button
+{
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  background-color: #ffc107;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.header
+{
+  text-align: center;
+  padding: auto;
+}
+@media (max-width: 700px)
+{
+  .card
+  {
+    grid-template-columns: 1fr;
+  }
+  .card-visual
+  {
+    display: none;
+  }
+  .page
+  {
+    padding: 16px;
+  }
+}

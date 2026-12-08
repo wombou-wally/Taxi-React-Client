@@ -1,0 +1,316 @@
+.customer-page
+{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+}
+.customer-header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.customer-brand
+{
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+.customer-greeting
+{
+  margin: 2px 0 0;
+  color: #374151;
+}
+.logout-button
+{
+  padding: 8px 22px;
+  border: 2px solid #1f2937;
+  border-radius: 20px;
+  background: transparent;
+  color: #1f2937;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.logout-button:hover
+{
+  background: #1f2937;
+  color: white;
+}
+.customer-layout
+{
+  flex: 1;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.ride-panel
+{
+  align-self: start;
+  padding: 28px;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.ride-panel-title
+{
+  margin: 0 0 4px;
+  text-align: left;
+}
+.ride-panel .subtitle
+{
+  margin: 0 0 24px;
+}
+.map-card
+{
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.map-container
+{
+  position: absolute;
+  inset: 0;
+}
+.address-field
+{
+  position: relative;
+}
+.suggestions
+{
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  margin: 6px 0 0;
+  padding: 6px 0;
+  list-style: none;
+  max-height: 240px;
+  overflow-y: auto;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+.suggestion-button
+{
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  border: 0;
+  background: transparent;
+  color: #1f2937;
+  font-family: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+.suggestion-button:hover,
+.suggestion-button:focus-visible
+{
+  background-color: #fff3cd;
+  outline: none;
+}
+.route-hint
+{
+  margin: 4px 0 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+.route-summary
+{
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+.route-summary-item
+{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+.route-summary-value
+{
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+.route-summary-label
+{
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+.fare-section
+{
+  margin-top: 20px;
+}
+.fare-title
+{
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: #1f2937;
+}
+.vehicle-options
+{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.vehicle-option
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  background-color: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 14px;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.vehicle-option:hover
+{
+  border-color: #ffc107;
+}
+.vehicle-option.selected
+{
+  border-color: #ffc107;
+  background-color: #fff8e1;
+}
+.vehicle-option-info
+{
+  display: flex;
+  flex-direction: column;
+}
+.vehicle-option-name
+{
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+.vehicle-option-seats
+{
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+.vehicle-option-fare
+{
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+}
+.searching
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+  text-align: center;
+}
+.spinner
+{
+  width: 44px;
+  height: 44px;
+  border: 5px solid #e5e7eb;
+  border-top-color: #ffc107;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+.searching-title
+{
+  margin: 16px 0 4px;
+  color: #1f2937;
+}
+.ride-details
+{
+  width: 100%;
+  margin: 20px 0 0;
+  padding: 0;
+  text-align: left;
+}
+.ride-detail
+{
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px solid #e5e7eb;
+}
+.ride-detail dt
+{
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+.ride-detail dd
+{
+  margin: 0;
+  font-weight: 600;
+  color: #111827;
+  text-align: right;
+}
+.secondary-button
+{
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  border: 2px solid #1f2937;
+  border-radius: 20px;
+  background: transparent;
+  color: #1f2937;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.secondary-button:hover:not(:disabled)
+{
+  background: #1f2937;
+  color: white;
+}
+.secondary-button:disabled
+{
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+@keyframes spin
+{
+  to
+  {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 860px)
+{
+  .customer-page
+  {
+    padding: 16px;
+  }
+  .customer-layout
+  {
+    grid-template-columns: 1fr;
+  }
+  .map-card
+  {
+    min-height: 340px;
+  }
+}

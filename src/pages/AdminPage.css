@@ -1,0 +1,5 @@
+/* The admin page shares its layout classes with DriverPage.css (page-header, card, button-row, ...). */
+.admin-page
+{
+  min-height: 100vh;
+}
